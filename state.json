@@ -2685,6 +2685,12 @@
     "name": "Corporate Tools",
     "launched": "2026-12-01T16:24:25.650Z",
     "url": "https://hackerone.com/corporatetools"
+   },
+   "anthropic-model-safety": {
+    "name": "Anthropic Cyber Jailbreak",
+    "launched": "2026-07-01T03:13:54.818Z",
+    "url": "https://hackerone.com/anthropic-model-safety",
+    "skipped": "older than window"
    }
   },
   "bugcrowd": {
@@ -5592,7 +5598,7 @@
    }
   }
  },
- "last_heartbeat": 1796091420.1600256,
+ "last_heartbeat": 1796163427.3299823,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

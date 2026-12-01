@@ -5579,6 +5579,11 @@
     "name": "Авто.ру",
     "launched": "2026-12-01T09:01:26.292044Z",
     "url": "https://bugbounty.standoff365.com/programs/autoru"
+   },
+   "wildberries_ns": {
+    "name": "Wildberries (НС)",
+    "launched": "2026-12-01T13:35:25.248603Z",
+    "url": "https://bugbounty.standoff365.com/programs/wildberries_ns"
    }
   }
  },

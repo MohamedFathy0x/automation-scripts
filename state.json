@@ -5120,6 +5120,12 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/aspira/aspiravdp",
     "skipped": "vdp"
+   },
+   "partenaprofessional/partenaprofessionalvdp": {
+    "name": "Partena Professional VDP",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp",
+    "skipped": "vdp"
    }
   },
   "yeswehack": {
@@ -5571,7 +5577,7 @@
    }
   }
  },
- "last_heartbeat": 1796019335.02961,
+ "last_heartbeat": 1796091420.1600256,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

@@ -5574,6 +5574,11 @@
     "launched": "2026-11-24T07:58:01.558109Z",
     "url": "https://bugbounty.standoff365.com/programs/metascan",
     "skipped": "vdp"
+   },
+   "autoru": {
+    "name": "Авто.ру",
+    "launched": "2026-12-01T09:01:26.292044Z",
+    "url": "https://bugbounty.standoff365.com/programs/autoru"
    }
   }
  },

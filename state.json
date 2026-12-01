@@ -2680,6 +2680,11 @@
     "name": "Anker",
     "launched": null,
     "url": "https://hackerone.com/anker"
+   },
+   "corporatetools": {
+    "name": "Corporate Tools",
+    "launched": "2026-12-01T16:24:25.650Z",
+    "url": "https://hackerone.com/corporatetools"
    }
   },
   "bugcrowd": {

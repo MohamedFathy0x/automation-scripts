@@ -5137,6 +5137,12 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp",
     "skipped": "vdp"
+   },
+   "hex/hex": {
+    "name": "Hex Vulnerability Disclosure Program",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/hex/hex",
+    "skipped": "vdp"
    }
   },
   "yeswehack": {
@@ -5598,7 +5604,7 @@
    }
   }
  },
- "last_heartbeat": 1796163427.3299823,
+ "last_heartbeat": 1796235462.0634987,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

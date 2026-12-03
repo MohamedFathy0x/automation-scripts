@@ -5601,6 +5601,11 @@
     "name": "Wildberries (НС)",
     "launched": "2026-12-01T13:35:25.248603Z",
     "url": "https://bugbounty.standoff365.com/programs/wildberries_ns"
+   },
+   "tbank-fraud": {
+    "name": "T-Bank Antifraud Bounty",
+    "launched": "2026-12-03T12:06:44.047331Z",
+    "url": "https://bugbounty.standoff365.com/programs/tbank-fraud"
    }
   }
  },

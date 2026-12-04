@@ -5143,6 +5143,12 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/hex/hex",
     "skipped": "vdp"
+   },
+   "anacondainc/kilocodevulnerabilitydisclosureprogram": {
+    "name": "KiloCode Vulnerability Disclosure Program",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram",
+    "skipped": "vdp"
    }
   },
   "yeswehack": {
@@ -5609,7 +5615,7 @@
    }
   }
  },
- "last_heartbeat": 1796307466.5059905,
+ "last_heartbeat": 1796379489.5214953,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

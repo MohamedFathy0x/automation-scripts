@@ -5149,6 +5149,12 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram",
     "skipped": "vdp"
+   },
+   "axelspringerse/thetelegraphvdp": {
+    "name": "The Telegraph VDP",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/axelspringerse/thetelegraphvdp",
+    "skipped": "vdp"
    }
   },
   "yeswehack": {
@@ -5615,7 +5621,7 @@
    }
   }
  },
- "last_heartbeat": 1796595993.9746265,
+ "last_heartbeat": 1796668140.621273,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

@@ -5155,6 +5155,12 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/axelspringerse/thetelegraphvdp",
     "skipped": "vdp"
+   },
+   "harrods/harrodsvdp": {
+    "name": "Harrods VDP",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/harrods/harrodsvdp",
+    "skipped": "vdp"
    }
   },
   "yeswehack": {
@@ -5621,7 +5627,7 @@
    }
   }
  },
- "last_heartbeat": 1796884524.0261776,
+ "last_heartbeat": 1796956681.0600884,
  "deep_bootstrapped": {
   "hackerone": true,
   "bugcrowd": true,

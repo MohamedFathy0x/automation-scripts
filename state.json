@@ -4198,6 +4198,11 @@
     "name": "Nord Security Managed Bug Bounty Engagement",
     "launched": null,
     "url": "https://bugcrowd.com/engagements/nord-security-mbb"
+   },
+   "/engagements/capableforconfluence-market": {
+    "name": "Capable for Confluence Managed Bug Bounty Engagement",
+    "launched": null,
+    "url": "https://bugcrowd.com/engagements/capableforconfluence-market"
    }
   },
   "intigriti": {

@@ -5166,6 +5166,11 @@
     "launched": null,
     "url": "https://app.intigriti.com/programs/harrods/harrodsvdp",
     "skipped": "vdp"
+   },
+   "hostinger/hostingersprintprogrampov": {
+    "name": "Hostinger Sprint Program (POV)",
+    "launched": null,
+    "url": "https://app.intigriti.com/programs/hostinger/hostingersprintprogrampov"
    }
   },
   "yeswehack": {
